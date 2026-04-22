@@ -1,0 +1,1 @@
+{\n  "name": "discord-music-bot",\n  "version": "1.0.0",\n  "description": "A Discord bot for playing music.",\n  "main": "index.js",\n  "scripts": {\n    "start": "node index.js"\n  },\n  "dependencies": {\n    "discord.js": "^14.0.0",\n    "dotenv": "^16.0.0",\n    "@discordjs/rest": "^1.0.0",\n    "@discordjs/builders": "^1.0.0",\n    "@discordjs/voice": "^0.10.0"\n  }\n}
